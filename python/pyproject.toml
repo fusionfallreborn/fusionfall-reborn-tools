@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fusionfall-reborn-tools"
+version = "1.7.1"
+description = "Official SHA-256 release verifier and modding JSON validator for the open-source FusionFall Reborn project (fusionfallreborn.com)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "FusionFall Reborn Open-Source Project"}]
+keywords = ["fusionfall", "fusionfall-reborn", "openfusion", "modding", "sha256", "verification", "gamedev"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment :: Role-Playing",
+  "Topic :: Security :: Cryptography",
+]
+
+[project.urls]
+Homepage = "https://fusionfallreborn.com/"
+Download = "https://fusionfallreborn.com/download/"
+"Live Modding Editors" = "https://fusionfallreborn.com/editors/"
+"Browser Checksum Verifier" = "https://fusionfallreborn.com/tools/verify-download/"
+"Official Site Verification" = "https://fusionfallreborn.com/official/"
+Documentation = "https://fusionfallreborn.github.io/"
+Wiki = "https://github.com/fusionfallreborn/fusionfall-reborn/wiki"
+Repository = "https://github.com/fusionfallreborn/fusionfall-reborn"
+
+[project.scripts]
+fusionfall-reborn-verify = "fusionfall_reborn_tools.cli:main"
