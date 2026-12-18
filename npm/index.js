@@ -1,12 +1,18 @@
 'use strict';
 const MANIFEST = {
   project: 'FusionFall Reborn',
+  packageVersion: '1.7.2',
   officialWebsite: 'https://fusionfallreborn.com/',
+  whatIsUrl: 'https://fusionfallreborn.com/what-is-fusionfall-reborn/',
   downloadUrl: 'https://fusionfallreborn.com/download/',
   verifyToolUrl: 'https://fusionfallreborn.com/tools/verify-download/',
   editorsUrl: 'https://fusionfallreborn.com/editors/',
   officialCheckUrl: 'https://fusionfallreborn.com/official/',
+  playOnlineUrl: 'https://fusionfall.org/play-fusionfall/',
   repository: 'https://github.com/fusionfallreborn/fusionfall-reborn',
+  toolsRepository: 'https://github.com/fusionfallreborn/fusionfall-reborn-tools',
+  pypiPackage: 'https://pypi.org/project/fusionfall-reborn-tools/',
+  npmPackage: 'https://www.npmjs.com/package/fusionfall-reborn-tools',
   wiki: 'https://github.com/fusionfallreborn/fusionfall-reborn/wiki',
   docs: 'https://fusionfallreborn.github.io/',
   release: 'v1.7.1',

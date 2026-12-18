@@ -1,11 +1,12 @@
 {
   "name": "fusionfall-reborn-tools",
-  "version": "1.7.1",
-  "description": "Official SHA-256 release verifier and modding JSON validator for the open-source FusionFall Reborn project (fusionfallreborn.com).",
+  "version": "1.7.2",
+  "description": "Official SHA-256 release verifier and modding JSON validator for the open-source FusionFall Reborn project (fusionfallreborn.com), paired with PyPI package fusionfall-reborn-tools.",
   "homepage": "https://fusionfallreborn.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fusionfallreborn/fusionfall-reborn-tools.git"
+    "url": "git+https://github.com/fusionfallreborn/fusionfall-reborn-tools.git",
+    "directory": "npm"
   },
   "bugs": {
     "url": "https://github.com/fusionfallreborn/fusionfall-reborn/issues"
@@ -13,11 +14,12 @@
   "license": "MIT",
   "main": "index.js",
   "bin": {
-    "fusionfall-reborn-verify": "./bin/fusionfall-reborn-verify.js"
+    "fusionfall-reborn-verify": "bin/fusionfall-reborn-verify.js"
   },
   "keywords": [
     "fusionfall",
     "fusionfall-reborn",
+    "play-fusionfall",
     "openfusion",
     "modding",
     "sha256",

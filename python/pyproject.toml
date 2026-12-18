@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fusionfall-reborn-tools"
-version = "1.7.1"
-description = "Official SHA-256 release verifier and modding JSON validator for the open-source FusionFall Reborn project (fusionfallreborn.com)."
+version = "1.7.2"
+description = "Official SHA-256 release verifier and modding JSON validator for the open-source FusionFall Reborn project (fusionfallreborn.com), paired with npm package fusionfall-reborn-tools."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.8"
 authors = [{name = "FusionFall Reborn Open-Source Project"}]
-keywords = ["fusionfall", "fusionfall-reborn", "openfusion", "modding", "sha256", "verification", "gamedev"]
+keywords = ["fusionfall", "fusionfall-reborn", "play-fusionfall", "openfusion", "modding", "sha256", "verification", "gamedev"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
@@ -22,10 +22,14 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://fusionfallreborn.com/"
+"What Is FusionFall Reborn" = "https://fusionfallreborn.com/what-is-fusionfall-reborn/"
 Download = "https://fusionfallreborn.com/download/"
 "Live Modding Editors" = "https://fusionfallreborn.com/editors/"
 "Browser Checksum Verifier" = "https://fusionfallreborn.com/tools/verify-download/"
 "Official Site Verification" = "https://fusionfallreborn.com/official/"
+"Play FusionFall Online" = "https://fusionfall.org/play-fusionfall/"
+"npm Package (Node.js)" = "https://www.npmjs.com/package/fusionfall-reborn-tools"
+"PyPI Package (Python)" = "https://pypi.org/project/fusionfall-reborn-tools/"
 Documentation = "https://fusionfallreborn.github.io/"
 Wiki = "https://github.com/fusionfallreborn/fusionfall-reborn/wiki"
 Repository = "https://github.com/fusionfallreborn/fusionfall-reborn"
