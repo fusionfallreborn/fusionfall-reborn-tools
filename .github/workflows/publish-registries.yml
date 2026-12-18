@@ -1,32 +1,40 @@
 name: Publish PyPI & npm Packages
 on:
   workflow_dispatch:
+  release:
+    types: [published]
 
 jobs:
   publish-pypi:
-    if: ${{ vars.ENABLE_PYPI != 'false' }}
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install build twine
+      - run: pip install build
       - run: python -m build python/ --outdir dist/
-      - run: twine upload dist/*
-        env:
-          TWINE_USERNAME: __token__
-          TWINE_PASSWORD: ${{ secrets.PYPI_API_TOKEN }}
+      - name: Publish to PyPI (OIDC Trusted Publisher or PYPI_API_TOKEN)
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          password: ${{ secrets.PYPI_API_TOKEN }}
+          skip-existing: true
 
   publish-npm:
-    if: ${{ vars.ENABLE_NPM != 'false' }}
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
           registry-url: 'https://registry.npmjs.org'
-      - run: npm publish ./npm --access public
+      - name: Publish to npmjs.com
+        run: npm publish ./npm --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
